@@ -129,7 +129,7 @@ How does this affect the output?
 
 ::::::::::::::::::::::::::::::::::::::: discussion
 
-### What does this change?
+### What does this change? (Optional)
 Imagine that you need to cite a key research paper in a grant application that has to be submitted in the next few hours.
 You accidentally deleted the paper from your reference manager and need to find its details as quickly as possible.
 There is a good chance that one of the paper's authors will review your grant proposal so you also need to make sure that those details are correct!
