@@ -84,14 +84,6 @@ Copy and paste the sentence you received into the shared notes document.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
-::::::::::::::::::::::::::::::::::::::: discussion
-
-### How does this compare to human communication?
-How does the way that large language model output is generated compare to the way that people communicate?
-How does your interpretation of a piece of text change if you know it was AI-generated, vs human-generated?
-
-::::::::::::::::::::::::::::::::::::::::::::::::::
-
 The randomness in chatbot response generation is intentional.
 It reduces the predictability of the chatbot's responses and makes them feel less "robotic".
 But the unpredictability also has some disadvantages.
