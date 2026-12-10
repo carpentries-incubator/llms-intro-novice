@@ -84,14 +84,6 @@ Copy and paste the sentence you received into the shared notes document.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
-::::::::::::::::::::::::::::::::::::::: discussion
-
-### How does this compare to human communication?
-How does the way that large language model output is generated compare to the way that people communicate?
-How does your interpretation of a piece of text change if you know it was AI-generated, vs human-generated?
-
-::::::::::::::::::::::::::::::::::::::::::::::::::
-
 The randomness in chatbot response generation is intentional.
 It reduces the predictability of the chatbot's responses and makes them feel less "robotic".
 But the unpredictability also has some disadvantages.
@@ -137,7 +129,7 @@ How does this affect the output?
 
 ::::::::::::::::::::::::::::::::::::::: discussion
 
-### What does this change?
+### What does this change? (Optional)
 Imagine that you need to cite a key research paper in a grant application that has to be submitted in the next few hours.
 You accidentally deleted the paper from your reference manager and need to find its details as quickly as possible.
 There is a good chance that one of the paper's authors will review your grant proposal so you also need to make sure that those details are correct!
