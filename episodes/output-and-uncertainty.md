@@ -104,7 +104,8 @@ These non-factual outputs have become known as _hallucinations_, although some o
 The model itself does not _know_ whether the words and sentences in the output it is generating are factually accurate.
 Nor can it be held accountable for the consequences of any inaccuracies.
 
-It's important to remember that an LLM does not understand the content of any text or code it generates.  
+>It's important to remember that an LLM does not understand the content of any text or code it generates.  
+
 For example, a model that can write a convincing paragraph about quantum mechanics has not ‘understood’ quantum mechanics. 
 It has learned what such paragraphs tend to look like.
 Verification is the responsibility of the human on whose behalf the text is being generated.
